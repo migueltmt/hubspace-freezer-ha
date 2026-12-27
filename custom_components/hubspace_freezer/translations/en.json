@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hubspace Freezer",
+        "description": "Add the freezers of your Hubspace account. No password is needed."
+      }
+    },
+    "abort": {
+      "hubspace_missing": "Set up the Hubspace integration first."
+    }
+  },
+  "entity": {
+    "number": {
+      "freezer_target": {
+        "name": "Freezer target"
+      },
+      "fridge_target": {
+        "name": "Refrigerator target"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Mode",
+        "state": {
+          "freezer": "Freeze",
+          "refrigerator": "Cool"
+        }
+      }
+    },
+    "switch": {
+      "super": {
+        "name": "Super"
+      }
+    }
+  }
+}

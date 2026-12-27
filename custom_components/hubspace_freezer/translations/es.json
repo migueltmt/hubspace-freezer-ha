@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hubspace Freezer",
+        "description": "Añade los congeladores de tu cuenta de Hubspace. No hace falta contraseña."
+      }
+    },
+    "abort": {
+      "hubspace_missing": "Configura primero la integración Hubspace."
+    }
+  },
+  "entity": {
+    "number": {
+      "freezer_target": {
+        "name": "Temperatura congelador"
+      },
+      "fridge_target": {
+        "name": "Temperatura nevera"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Modo",
+        "state": {
+          "freezer": "Congelar",
+          "refrigerator": "Enfriar"
+        }
+      }
+    },
+    "switch": {
+      "super": {
+        "name": "Super"
+      }
+    }
+  }
+}
